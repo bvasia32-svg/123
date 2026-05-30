@@ -1,0 +1,2 @@
+eth-account
+https://github.com/hyperliquid-dex/hyperliquid-python-sdk/archive/refs/heads/master.zip
